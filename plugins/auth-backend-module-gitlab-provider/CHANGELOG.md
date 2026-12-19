@@ -1,5 +1,13 @@
 # @backstage/plugin-auth-backend-module-gitlab-provider
 
+## 0.4.11-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/backend-plugin-api@1.12.2-next.0
+  - @backstage/plugin-auth-node@0.8.1-next.0
+
 ## 0.4.10
 
 ### Patch Changes

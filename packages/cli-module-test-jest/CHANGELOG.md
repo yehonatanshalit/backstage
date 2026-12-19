@@ -1,5 +1,14 @@
 # @backstage/cli-module-test-jest
 
+## 0.1.10-next.0
+
+### Patch Changes
+
+- c013c8c: `repo test` now finds the packages to test in the same way as the other `repo` commands, as groundwork for pnpm support. Workspace patterns that start with `!` leave packages out, `node_modules` directories are not searched, and a workspace package without a `name` fails the command, as it does for `repo lint` and `repo build`.
+- Updated dependencies
+  - @backstage/cli-node@0.5.0-next.0
+  - @backstage/cli-common@0.4.1-next.0
+
 ## 0.1.9
 
 ### Patch Changes
